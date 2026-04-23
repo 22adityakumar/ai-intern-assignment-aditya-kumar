@@ -14,7 +14,7 @@ def main():
         sys.exit(1)
 
     # 2. Initialize the Client
-    # We use 'Mistral-7B-Instruct' because it is fast, free, and excellent at general questions.
+    # We use  "HuggingFaceH4/zephyr-7b-beta" because it is fast, free, and excellent at general questions.
     model_id = "HuggingFaceH4/zephyr-7b-beta"
     client = InferenceClient(model=model_id, token=api_token)
 
