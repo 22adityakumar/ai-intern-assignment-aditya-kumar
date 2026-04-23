@@ -6,7 +6,7 @@ This is a Python-based script that allows a user to ask questions in the console
 
 1. **User Input:** Prompts the user to type a question into the terminal.
 2. **API Interaction:** Sends that text to the Hugging Face Inference API.
-3. **Processing:** Uses a pre-trained model (Mistral-7B) to generate a relevant response.
+3. **Processing:** Uses a pre-trained model (zephyr-7b-beta) to generate a relevant response.
 4. **Console Output:** Prints the AI's response clearly back to the user.
 
 ## Why Hugging Face Inference API?
