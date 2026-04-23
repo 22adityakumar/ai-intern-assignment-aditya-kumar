@@ -49,7 +49,7 @@ To keep your token secure, it is recommended to set it as an environment variabl
 
 ```bash
 export HF_TOKEN="your_token_here"
-python main.py
+python llm.py
 ```
 
 ---
@@ -58,7 +58,7 @@ python main.py
 
 ```cmd
 set HF_TOKEN=your_token_here
-python main.py
+python llm.py
 ```
 
 ---
@@ -67,7 +67,7 @@ python main.py
 
 ```powershell
 $env:HF_TOKEN="your_token_here"
-python main.py
+python llm.py
 ```
 
 ---
